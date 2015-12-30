@@ -4,7 +4,7 @@ LocaleManager is a practical tool to manage resources files of different locales
 
 ![locale translate tool](https://github.com/bretonne/localeManager/blob/master/wiki/translate.PNG)
 
-The Detailed How to Steps can be found in [here](http://nextdoorcoder.blogspot.com/2009/03/how-to-use-localemanager.html).
+The Detailed How to Steps can be found in [http://nextdoorcoder.blogspot.com/2009/03/how-to-use-localemanager.html](http://nextdoorcoder.blogspot.com/2009/03/how-to-use-localemanager.html).
 
 A problem I have been facing recently during software development with localization support is that the en_US base locale files change from time to time as new strings are added to codes and it is hard to keep the files for other locales in sync. I couldn't find any simple and free tool like this on the web so I decided to develop it by myself.
 
