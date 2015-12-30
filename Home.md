@@ -17,3 +17,5 @@ It supports two types for resource files: .properties files for Java or Flex .re
            --- fr - resource files in French
 
 It is a C# implementation. Here are the sources for the initial version without the translate function.  I didn't open source the part with the Translate API because in theory, everybody that wants to use this tool should request their own Bing Translate API developer app ID from Microsoft and then use that ID instead.  It will be quite troublesome to do that unless they already have an ID.  The source has my own  app ID embedded so I don't want to share it.  But you can use it to do some automatic translation as long as the amount is not huge.  Otherwise, I may have to disable my app ID.
+
+For .Net Developers, you can refer to my article about ResourceBundle to see how it is possible to organize resource files this way for .Net applications including WPF applications.
