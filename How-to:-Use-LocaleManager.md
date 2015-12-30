@@ -2,7 +2,7 @@ The Detailed How to Steps can be found in http://nextdoorcoder.blogspot.com/2009
 
 Or you can just follow the following:
 
-1. Start the program. Then select base locale directory, e.g. en_us.
+1. . Start the program. Then select base locale directory, e.g. en_us.
 ![Main window](https://github.com/bretonne/localeManager/blob/master/wiki/localeMain.png)
 
 ![Select base locale](https://github.com/bretonne/localeManager/blob/master/wiki/localeSelectBase.png)
