@@ -12,4 +12,4 @@ It supports two types for resource files: .properties files for Java or Flex .re
            --- de - resource files in German 
            --- fr - resource files in French
 
-It is a C# implementation. Here are the sources for the initial version without the translate function.  I didn't open source the part with the Translate API because I didn't spend time to externalize the developer app ID so my app ID is in the code. It will be troublesome for everybody to request their own Bing Translate developer app ID from Microsoft if they want to use the tool.   
+It is a C# implementation. Here are the sources for the initial version without the translate function.  I didn't open source the part with the Translate API because in theory, everybody that wants to use this tool should request their own Bing Translate API developer app ID from Microsoft and then use that ID instead.  It will be quite troublesome to do that unless they already have an ID.  The source has my own  app ID embedded so I don't want to share it.  But you can use it to do some automatic translation as long as the amount is not huge.  Otherwise, I may have to disable my app ID.
